@@ -1,0 +1,13 @@
+# Web3 Security Audit Tool - Dependencias
+# Instala con: pip install -r requirements.txt
+
+# Core
+scapy>=2.5.0          # ARP scan, captura de paquetes
+requests>=2.28.0       # Probing JSON-RPC
+rich>=13.0.0           # Terminal UI con tablas y colores
+
+# Proxy SSL (opcional)
+mitmproxy>=10.0.0      # Proxy SSL/HTTPS/HSTS
+
+# Utilidades opcionales
+ipaddress              # Ya incluido en Python 3.3+
