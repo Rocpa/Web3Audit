@@ -327,7 +327,6 @@ sudo lab-proxy
 web3audit/
 ├── web3audit.py              # Main auditing tool
 ├── README.md                 # This file
-├── SETUP_VMS.md              # Step-by-step VM creation guide
 ├── setup_virtualbox_network.sh  # Host-side network setup
 ├── setup_attacker.sh         # VM-ATTACKER setup (Kali)
 ├── setup_victim.sh           # VM-VICTIM setup (Ubuntu)
